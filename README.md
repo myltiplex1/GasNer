@@ -23,7 +23,7 @@ This project presents a Named Entity Recognition (NER) system for automatically 
 .
 ├── gas_bert_dataset_collection.ipynb   # Collect and annotate dataset using spaCy, regex, and Doccano
 ├── gas_bert_finetune.ipynb             # Fine-tuning & evaluation scripts for SciBERT and MatSciBERT
-├── test.txt                            # Contains links to trained models and dataset
+├── info.txt                            # Contains links to trained models and dataset
 ```
 
 ---
