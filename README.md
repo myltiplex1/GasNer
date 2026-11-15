@@ -1,73 +1,75 @@
 # GasNER
 
-**Named Entity Recognition for Extracting Gas Sensor Synthesis Parameters Using Fine-Tuned BERT Models**
+Named entity recognition for the hydrothermal synthesis parameters of metal oxide gas sensors. This repository holds the data, annotation guide, notebooks and saved outputs behind the paper *NER-Based Extraction of Metal Oxide Synthesis Parameters for Gas Sensitivity Using BERT Models*, which is currently under review.
 
-This project presents a Named Entity Recognition (NER) system for automatically extracting synthesis parameters (e.g., materials, precursors, temperatures, gas sensitivity) from scientific literature on metal oxide gas sensors. I fine-tuned two domain-specific language models — **SciBERT** and **MatSciBERT** — on a custom-labeled dataset focused on hydrothermal synthesis techniques.
+## The study in brief
 
----
+SciBERT and MatSciBERT were fine-tuned on 498 templated sentences labelled for nine entity types. The models were then evaluated in three settings: on a held-out templated split and in five-fold cross-validation, on 99 records taken from 74 published papers, and after continued fine-tuning with literature records added to training, using folds grouped by source paper. A regular-expression baseline is also scored for temperature and reaction time.
 
-## 🧠 Project Highlights
+| Evaluation | Data | SciBERT F1 | MatSciBERT F1 |
+|---|---|---|---|
+| Templated held-out split | 51 templated sentences | 1.000 | 1.000 |
+| Templated five-fold cross-validation | 498 templated sentences | 1.000 ± 0.000 | 1.000 ± 0.000 |
+| Real literature, single pass | 99 literature records | 0.253 | 0.268 |
+| Real literature, five-fold baseline | paper-grouped folds | 0.270 ± 0.089 | 0.284 ± 0.100 |
+| Real literature, after mixing | paper-grouped folds | 0.614 ± 0.067 | 0.686 ± 0.100 |
 
-- 🔬 **Domain**: Materials Science — Gas Sensor Synthesis
-- 🤖 **Models Used**: SciBERT, MatSciBERT (via Hugging Face)
-- 📝 **Dataset**: 500 labeled sentences annotated using Doccano
-- 🎯 **Task**: Named Entity Recognition (NER) for MATERIAL, PRECURSOR, TEMPERATURE, PH, GAS_SENSITIVITY, etc.
-- 📊 **Evaluation**: Precision, Recall, F1-Score, Confusion Matrices
-- ✅ **Result**: MatSciBERT slightly outperformed SciBERT in overall F1-Score
+All scores are entity-level micro-averaged F1 computed with seqeval, so a prediction counts only when both the span and its type match. The ± values are standard deviations across folds. The continued fine-tuning also included three further epochs on the templated sentences, and no control run without the literature records was made, so the improvement after mixing cannot be credited to the literature records alone.
 
----
+## Entity types
 
-## 📂 File Structure
+`MATERIAL`, `PRECURSOR`, `PRECURSOR_CONCENTRATION`, `TEMPERATURE`, `REACTION_TIME`, `PRESSURE`, `PH`, `SENSOR_RESPONSE` and `ADSORPTION_ENERGY`, encoded with the BIO scheme as 19 labels. The rules for each type are in `annotation/annotation_guide_v1.md`.
 
-```bash
-.
-├── gas_bert_dataset_collection.ipynb   # Collect and annotate dataset using spaCy, regex, and Doccano
-├── gas_bert_finetune.ipynb             # Fine-tuning & evaluation scripts for SciBERT and MatSciBERT
-├── info.txt                            # Contains links to trained models and dataset
+## Repository layout
+
+```
+data/
+  frozen/        the files used for every experiment, with SHA-256 checksums in MANIFEST.json
+  raw/           the original templated CSV and the real records before the revision audit
+annotation/
+  annotation_guide_v1.md
+  real99_audit_v1.csv   per-record verification, original and revised labels, and the reason for each change
+notebooks/
+  01_data_collection.ipynb      CrossRef retrieval, value extraction and templating, kept as it was run
+  02_finetune_and_evaluate.ipynb  all 22 model fits and evaluations, with outputs
+scripts/
+  build_templated.py   raw templated CSV  -> templated corpus with character spans
+  build_audit.py       real records before audit -> audited records and audit CSV
+  freeze.py            audited files -> data/frozen/ and paper-grouped folds
+  pooled_scores.py     saved predictions -> pooled before/after scores and bootstrap intervals
+results/
+  settings.json  hyperparameters, software versions and run times
+  tables/        per-entity scores for every evaluation, pooled scores and bootstrap intervals
+  predictions/   saved predictions for every evaluated record
+  figures/       confusion matrices and summary chart
 ```
 
----
+## Reproducing the results
 
-## 📥 Download Links
+**Training and evaluation.** Open `notebooks/02_finetune_and_evaluate.ipynb` in Google Colab with a GPU runtime, upload the four files in `data/frozen/` to `/content/`, and run every cell in order. The notebook checks the checksums, confirms that every label span matches its sentence and that no paper appears on both sides of a fold, and stops if any check fails. It writes all tables, predictions and figures to `MyDrive/GasSensorNER_v2/`. The 22 fits took about 25 minutes on an NVIDIA T4. Small differences in the scores can come from different library versions or GPUs, and the versions used are listed in `results/settings.json`.
 
-check info.txt
+**Pooled scores and bootstrap intervals.** The pooled before-and-after scores, false-positive counts and 95% bootstrap intervals reported in the paper come from the saved predictions:
 
----
+```
+pip install seqeval pandas numpy
+python scripts/pooled_scores.py results
+```
 
-## 🚀 How to Use
+The script runs from the repository root and takes a few minutes. The intervals use 2,000 resamples of records drawn with Python's `random` module (seed 42), taking the 2.5th and 97.5th percentiles of micro-averaged F1.
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/myltiplex1/GasNer.git
-   cd GasNER
-   ```
+**Rebuilding the frozen data.** From the repository root:
 
-2. Open and run the Jupyter Notebooks in order:
-   - `gas_bert_dataset_collection.ipynb` to collect and annotate data
-   - `gas_bert_finetune.ipynb` to fine-tune and test the models
+```
+mkdir -p rebuild/frozen && cd rebuild
+python ../scripts/build_templated.py ../data/raw/synthesis_sentences_data.csv templated_v1_draft.json
+python ../scripts/build_audit.py ../data/raw/real99_before_audit.json real99_audit_v1.json real99_audit_v1.csv
+python ../scripts/freeze.py
+```
 
-3. Optionally, download the pre-trained models and dataset from `test.txt`.
+This writes into `rebuild/frozen/` and reproduces `templated_v1.json`, `real99_v1.json` and `real99_folds_v1.json` byte for byte, which can be confirmed against the checksums in `data/frozen/MANIFEST.json`. The manifest written by `freeze.py` is unsigned, and the training notebook will not run with it, so keep the committed manifest.
 
----
+## About the data
 
-## 📈 Results Summary
+The templated sentences were produced by writing values extracted from CrossRef abstracts into a small family of sentence patterns. The collection notebook did not record which paper supplied each value, so the templated sentences cannot be traced back to individual papers.
 
-| Model        | Micro F1 Score | Best Entity Recognition |
-|--------------|----------------|--------------------------|
-| **SciBERT**  | 0.94           | MATERIAL, PRECURSOR      |
-| **MatSciBERT** | **0.9537**   | MATERIAL, TEMPERATURE    |
-
-MatSciBERT produced cleaner token boundaries and more accurate outputs for chemical entities.
-
----
-
-## 🧪 Entities Extracted
-
-- `MATERIAL` — e.g., ZnO, TiO2
-- `PRECURSOR` — e.g., Zn(NO₃)₂
-- `TEMPERATURE` — e.g., 180°C
-- `PH` — e.g., pH 7
-- `GAS_SENSITIVITY` — e.g., 40 ppm
-- `REACTION_TIME`, `PRESSURE`, `PRECURSOR_CONC.`, `ADSORPTION_ENERGY`
-
----
+Of the 99 real-literature records, 30 were collected by the authors from 10 open-access papers and 69 were collected with a Python pipeline built on LangChain and then checked by the authors against their sources. During revision, the 21 records still marked as unverified were checked again against the published articles. Every record carries its source citation and a DOI-based `paper_id`. The records are short quotations from published papers, and copyright in the original text remains with the publishers.

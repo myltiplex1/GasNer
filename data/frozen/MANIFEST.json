@@ -1,0 +1,26 @@
+{
+ "version": "v1",
+ "created": "2026-11-03",
+ "status": "SIGNED OFF",
+ "schema": [
+  "MATERIAL",
+  "TEMPERATURE",
+  "REACTION_TIME",
+  "PRECURSOR",
+  "PRECURSOR_CONCENTRATION",
+  "PRESSURE",
+  "PH",
+  "SENSOR_RESPONSE",
+  "ADSORPTION_ENERGY"
+ ],
+ "files": {
+  "real99_v1.json": "36c54339ee3f333e334395da78e306cb81998618734dd99ef4470442a512b97c",
+  "templated_v1.json": "a2f8ae38952da4450ee9d7a9ca8a0fcd5d282556d95800555800b396494301e6",
+  "real99_folds_v1.json": "3b6fa29915a802620f81faf1519aa29b7affc113b17b91dc7caf35e732800b93"
+ },
+ "signoff": {
+  "date": "2026-11-03",
+  "scope": "technical review of all annotations and text corrections in v1 (99 records, 155 entities; 498 templated records, 3,311 entities)",
+  "note": "Signed off by the authors after reviewing all 66 label changes and 8 text changes."
+ }
+}

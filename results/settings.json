@@ -1,0 +1,162 @@
+{
+ "dataset_version": "v1",
+ "dataset_checksums": {
+  "real99_v1.json": "36c54339ee3f333e334395da78e306cb81998618734dd99ef4470442a512b97c",
+  "templated_v1.json": "a2f8ae38952da4450ee9d7a9ca8a0fcd5d282556d95800555800b396494301e6",
+  "real99_folds_v1.json": "3b6fa29915a802620f81faf1519aa29b7affc113b17b91dc7caf35e732800b93"
+ },
+ "schema": [
+  "MATERIAL",
+  "TEMPERATURE",
+  "REACTION_TIME",
+  "PRECURSOR",
+  "PRECURSOR_CONCENTRATION",
+  "PRESSURE",
+  "PH",
+  "SENSOR_RESPONSE",
+  "ADSORPTION_ENERGY"
+ ],
+ "models": {
+  "SciBERT": "allenai/scibert_scivocab_uncased",
+  "MatSciBERT": "m3rg-iitd/matscibert"
+ },
+ "seed": 42,
+ "base_epochs": {
+  "SciBERT": 25,
+  "MatSciBERT": 50
+ },
+ "cv_epochs": 10,
+ "mix_epochs": 3,
+ "lr": 2e-05,
+ "mix_lr": 1e-05,
+ "batch": 16,
+ "weight_decay": 0.01,
+ "max_len": 512,
+ "oversample": 3,
+ "checkpoint_selection": "best validation entity F1 (base); final epoch (CV, mixing)",
+ "mix_training_data": "all templated sentences + other four real folds x oversample",
+ "alignment": "single tokenisation; char-offset overlap; first token B-, others I-",
+ "metric": "seqeval entity-level micro average, default IOB2 mode",
+ "versions": {
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.22.0",
+  "datasets": "4.8.5",
+  "scikit-learn": "1.6.1",
+  "seqeval": "installed",
+  "cuda": "13.0",
+  "gpu": "Tesla T4"
+ },
+ "runtime": [
+  {
+   "fit": "SciBERT base",
+   "epochs": 25,
+   "seconds": 572.3
+  },
+  {
+   "fit": "MatSciBERT base",
+   "epochs": 50,
+   "seconds": 740.7
+  },
+  {
+   "fit": "SciBERT CV fold 1",
+   "epochs": 10,
+   "seconds": 18.3
+  },
+  {
+   "fit": "SciBERT CV fold 2",
+   "epochs": 10,
+   "seconds": 17.3
+  },
+  {
+   "fit": "SciBERT CV fold 3",
+   "epochs": 10,
+   "seconds": 17.0
+  },
+  {
+   "fit": "SciBERT CV fold 4",
+   "epochs": 10,
+   "seconds": 17.5
+  },
+  {
+   "fit": "SciBERT CV fold 5",
+   "epochs": 10,
+   "seconds": 17.1
+  },
+  {
+   "fit": "MatSciBERT CV fold 1",
+   "epochs": 10,
+   "seconds": 17.6
+  },
+  {
+   "fit": "MatSciBERT CV fold 2",
+   "epochs": 10,
+   "seconds": 17.1
+  },
+  {
+   "fit": "MatSciBERT CV fold 3",
+   "epochs": 10,
+   "seconds": 17.4
+  },
+  {
+   "fit": "MatSciBERT CV fold 4",
+   "epochs": 10,
+   "seconds": 17.1
+  },
+  {
+   "fit": "MatSciBERT CV fold 5",
+   "epochs": 10,
+   "seconds": 17.0
+  },
+  {
+   "fit": "SciBERT mix fold 1",
+   "epochs": 3,
+   "seconds": 14.8
+  },
+  {
+   "fit": "SciBERT mix fold 2",
+   "epochs": 3,
+   "seconds": 18.2
+  },
+  {
+   "fit": "SciBERT mix fold 3",
+   "epochs": 3,
+   "seconds": 11.6
+  },
+  {
+   "fit": "SciBERT mix fold 4",
+   "epochs": 3,
+   "seconds": 10.3
+  },
+  {
+   "fit": "SciBERT mix fold 5",
+   "epochs": 3,
+   "seconds": 10.5
+  },
+  {
+   "fit": "MatSciBERT mix fold 1",
+   "epochs": 3,
+   "seconds": 10.2
+  },
+  {
+   "fit": "MatSciBERT mix fold 2",
+   "epochs": 3,
+   "seconds": 10.2
+  },
+  {
+   "fit": "MatSciBERT mix fold 3",
+   "epochs": 3,
+   "seconds": 10.2
+  },
+  {
+   "fit": "MatSciBERT mix fold 4",
+   "epochs": 3,
+   "seconds": 9.8
+  },
+  {
+   "fit": "MatSciBERT mix fold 5",
+   "epochs": 3,
+   "seconds": 10.6
+  }
+ ]
+}

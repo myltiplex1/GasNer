@@ -1,0 +1,2217 @@
+[
+ {
+  "id": "R01",
+  "n": 1,
+  "paper_id": "P01",
+  "source": "Xue et al., Nanomaterials 2018, 8(12):1025, doi:10.3390/nano8121025",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "Following, the above homogenous solution was transferred to a 100 mL of stainless autoclave lined with a Teflon vessel and heated to 180 °C for 12 h.",
+  "spans": [
+   {
+    "start": 133,
+    "end": 139,
+    "label": "TEMPERATURE",
+    "text": "180 °C"
+   },
+   {
+    "start": 144,
+    "end": 148,
+    "label": "REACTION_TIME",
+    "text": "12 h"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R02",
+  "n": 2,
+  "paper_id": "P01",
+  "source": "Xue et al., Nanomaterials 2018, 8(12):1025",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "In a typical process of synthesize CeO2-SnO2 composites, 3.6 g SnCl2·2H2O and 11.76 g Na3C6H5O7·2H2O were dissolved into 40 mL of distilled water with stirring.",
+  "spans": [
+   {
+    "start": 35,
+    "end": 44,
+    "label": "MATERIAL",
+    "text": "CeO2-SnO2"
+   },
+   {
+    "start": 63,
+    "end": 73,
+    "label": "PRECURSOR",
+    "text": "SnCl2·2H2O"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R03",
+  "n": 3,
+  "paper_id": "P01",
+  "source": "Xue et al., Nanomaterials 2018, 8(12):1025",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "Subsequently, 0.182 g (3 wt.%) Ce(NO3)3·6H2O added into the above mixture with ultrasonic treatment for 20 min.",
+  "spans": [
+   {
+    "start": 31,
+    "end": 44,
+    "label": "PRECURSOR",
+    "text": "Ce(NO3)3·6H2O"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R04",
+  "n": 4,
+  "paper_id": "P01",
+  "source": "Xue et al., Nanomaterials 2018, 8(12):1025",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "In summary, the flower-like CeO2-doped SnO2 nanostructures were successfully synthesized by a facile one-step hydrothermal synthesis reaction using Na3C6H5O7·2H2O as stabilizer, SnCl2·2H2O and Ce(NO3)3·6H2O as precursors.",
+  "spans": [
+   {
+    "start": 28,
+    "end": 43,
+    "label": "MATERIAL",
+    "text": "CeO2-doped SnO2"
+   },
+   {
+    "start": 178,
+    "end": 188,
+    "label": "PRECURSOR",
+    "text": "SnCl2·2H2O"
+   },
+   {
+    "start": 193,
+    "end": 206,
+    "label": "PRECURSOR",
+    "text": "Ce(NO3)3·6H2O"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "MATERIAL widened to full name; second precursor Ce(NO3)3·6H2O was unlabelled",
+  "evidence": ""
+ },
+ {
+  "id": "R05",
+  "n": 5,
+  "paper_id": "P01",
+  "source": "Xue et al., Nanomaterials 2018, 8(12):1025",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The response of 5 wt.% CeO2-SnO2 sensor to 200 ppm TEA at the optimal working temperature of 310 °C is 252.2, which is about 3.8 times higher than that of undoped one.",
+  "spans": [
+   {
+    "start": 23,
+    "end": 32,
+    "label": "MATERIAL",
+    "text": "CeO2-SnO2"
+   },
+   {
+    "start": 103,
+    "end": 108,
+    "label": "SENSOR_RESPONSE",
+    "text": "252.2"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "310 °C is operating temperature (not synthesis); GAS_SENSITIVITY = response value",
+  "evidence": ""
+ },
+ {
+  "id": "R06",
+  "n": 6,
+  "paper_id": "P02",
+  "source": "Ren et al., Nanomaterials 2022, 12(2):228, doi:10.3390/nano12020228",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "Then, 0.8 g of NaOH and 0.9 g of SnCl4•5H2O were subsequently dissolved into the above-mentioned mixed solution by magnetic stirring for 30 min.",
+  "spans": [
+   {
+    "start": 33,
+    "end": 43,
+    "label": "PRECURSOR",
+    "text": "SnCl4•5H2O"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R07",
+  "n": 7,
+  "paper_id": "P02",
+  "source": "Ren et al., Nanomaterials 2022, 12(2):228",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "After stirring for 30 min, the solution was loaded into a 50 mL Teflon-lined stainless-steel autoclave and maintained at 160 °C for 24 h.",
+  "spans": [
+   {
+    "start": 121,
+    "end": 127,
+    "label": "TEMPERATURE",
+    "text": "160 °C"
+   },
+   {
+    "start": 132,
+    "end": 136,
+    "label": "REACTION_TIME",
+    "text": "24 h"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R08",
+  "n": 8,
+  "paper_id": "P02",
+  "source": "Ren et al., Nanomaterials 2022, 12(2):228",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The results indicate that the SN-1 sample-based gas sensor displayed the highest response value (53.6) and fastest response and recovery speed (5/9 s) at 275 °C towards 50 ppm formaldehyde.",
+  "spans": [
+   {
+    "start": 97,
+    "end": 101,
+    "label": "SENSOR_RESPONSE",
+    "text": "53.6"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "275 °C is operating temperature; GAS_SENSITIVITY = response value",
+  "evidence": ""
+ },
+ {
+  "id": "R09",
+  "n": 9,
+  "paper_id": "P02",
+  "source": "Ren et al., Nanomaterials 2022, 12(2):228",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The maximum sensor responses of SN-1, SN-2, and SN-3 at 275 °C relative to 50 ppm HCHO gas molecular are 53.6, 38.3, and 17.0, respectively.",
+  "spans": [
+   {
+    "start": 105,
+    "end": 109,
+    "label": "SENSOR_RESPONSE",
+    "text": "53.6"
+   },
+   {
+    "start": 111,
+    "end": 115,
+    "label": "SENSOR_RESPONSE",
+    "text": "38.3"
+   },
+   {
+    "start": 121,
+    "end": 125,
+    "label": "SENSOR_RESPONSE",
+    "text": "17.0"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "275 °C is operating temperature; three response values were unlabelled",
+  "evidence": ""
+ },
+ {
+  "id": "R10",
+  "n": 10,
+  "paper_id": "P03",
+  "source": "Hjiri et al., Sensors 2019, 19(1):167, doi:10.3390/s19010167",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "This precursor was dissolved in water after magnetic stirring for 1 h to obtain a 0.1 M solution.",
+  "spans": [
+   {
+    "start": 82,
+    "end": 87,
+    "label": "PRECURSOR_CONCENTRATION",
+    "text": "0.1 M"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R11",
+  "n": 11,
+  "paper_id": "P03",
+  "source": "Hjiri et al., Sensors 2019, 19(1):167",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The final solution was poured into a Teflon lined steel autoclave which was heated in a programmed furnace at 200 °C for 10 h.",
+  "spans": [
+   {
+    "start": 110,
+    "end": 116,
+    "label": "TEMPERATURE",
+    "text": "200 °C"
+   },
+   {
+    "start": 121,
+    "end": 125,
+    "label": "REACTION_TIME",
+    "text": "10 h"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R12",
+  "n": 12,
+  "paper_id": "P03",
+  "source": "Hjiri et al., Sensors 2019, 19(1):167",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The starting material is FeCl3 powder.",
+  "spans": [
+   {
+    "start": 25,
+    "end": 30,
+    "label": "PRECURSOR",
+    "text": "FeCl3"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R13",
+  "n": 13,
+  "paper_id": "P03",
+  "source": "Hjiri et al., Sensors 2019, 19(1):167",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "At this temperature, the sensor response presents a maximum value of 3.4 for 5 ppm of NO2.",
+  "spans": [
+   {
+    "start": 69,
+    "end": 72,
+    "label": "SENSOR_RESPONSE",
+    "text": "3.4"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "GAS_SENSITIVITY = response value, not gas concentration",
+  "evidence": ""
+ },
+ {
+  "id": "R14",
+  "n": 14,
+  "paper_id": "P03",
+  "source": "Hjiri et al., Sensors 2019, 19(1):167",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "A response, (ΔR/R0)% of 59.9 at 1 ppm, was obtained, which indicates the high sensitivity of our device as an NO2 sensor.",
+  "spans": [
+   {
+    "start": 24,
+    "end": 28,
+    "label": "SENSOR_RESPONSE",
+    "text": "59.9"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "span trimmed to the response value",
+  "evidence": ""
+ },
+ {
+  "id": "R15",
+  "n": 15,
+  "paper_id": "P04",
+  "source": "Hambir & Jagtap, R. Soc. Open Sci. 2023, 10(4):221135, doi:10.1098/rsos.221135",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "In this synthesis method, 5 mmol Na2WO4 · 2H2O was mixed in 120 ml DI water with constant stirring so as to make a transparent solution, and then a 3 M HCl solution was added drop-wise into the transparent solution until the pH value reached 1.",
+  "spans": [
+   {
+    "start": 33,
+    "end": 46,
+    "label": "PRECURSOR",
+    "text": "Na2WO4 · 2H2O"
+   },
+   {
+    "start": 242,
+    "end": 243,
+    "label": "PH",
+    "text": "1"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "3 M is the HCl concentration, not a precursor; pH 1 was unlabelled",
+  "evidence": ""
+ },
+ {
+  "id": "R16",
+  "n": 16,
+  "paper_id": "P04",
+  "source": "Hambir & Jagtap, R. Soc. Open Sci. 2023, 10(4):221135",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "Following that, the mixture was transferred to 200 ml Teflon-lined stainless-steel autoclave and held at 120°C, 160°C and 200°C for 12 h.",
+  "spans": [
+   {
+    "start": 105,
+    "end": 110,
+    "label": "TEMPERATURE",
+    "text": "120°C"
+   },
+   {
+    "start": 112,
+    "end": 117,
+    "label": "TEMPERATURE",
+    "text": "160°C"
+   },
+   {
+    "start": 122,
+    "end": 127,
+    "label": "TEMPERATURE",
+    "text": "200°C"
+   },
+   {
+    "start": 132,
+    "end": 136,
+    "label": "REACTION_TIME",
+    "text": "12 h"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "'160°C and 200°C' was one span covering two values; now one span per value",
+  "evidence": ""
+ },
+ {
+  "id": "R17",
+  "n": 17,
+  "paper_id": "P04",
+  "source": "Hambir & Jagtap, R. Soc. Open Sci. 2023, 10(4):221135",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "When exposed to 5, 25, 30, 50, 75 and 100 ppm NO2 gas, the corresponding response values of the sensor are 7.98, 17.89, 18.21, 31.45, 40.55 and 66.22, which are much larger than those of the W1 and W2 sensors.",
+  "spans": [
+   {
+    "start": 107,
+    "end": 111,
+    "label": "SENSOR_RESPONSE",
+    "text": "7.98"
+   },
+   {
+    "start": 113,
+    "end": 118,
+    "label": "SENSOR_RESPONSE",
+    "text": "17.89"
+   },
+   {
+    "start": 120,
+    "end": 125,
+    "label": "SENSOR_RESPONSE",
+    "text": "18.21"
+   },
+   {
+    "start": 127,
+    "end": 132,
+    "label": "SENSOR_RESPONSE",
+    "text": "31.45"
+   },
+   {
+    "start": 134,
+    "end": 139,
+    "label": "SENSOR_RESPONSE",
+    "text": "40.55"
+   },
+   {
+    "start": 144,
+    "end": 149,
+    "label": "SENSOR_RESPONSE",
+    "text": "66.22"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "bare numbers matched the wrong places; GAS_SENSITIVITY = the six response values",
+  "evidence": ""
+ },
+ {
+  "id": "R18",
+  "n": 18,
+  "paper_id": "P04",
+  "source": "Hambir & Jagtap, R. Soc. Open Sci. 2023, 10(4):221135",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The prepared sensors showed considerably better sensor response (Rg/Ra = 17.48) at 185°C for 25 ppm NO2.",
+  "spans": [
+   {
+    "start": 73,
+    "end": 78,
+    "label": "SENSOR_RESPONSE",
+    "text": "17.48"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "185°C is operating temperature; response value 17.48",
+  "evidence": ""
+ },
+ {
+  "id": "R19",
+  "n": 19,
+  "paper_id": "P04",
+  "source": "Hambir & Jagtap, R. Soc. Open Sci. 2023, 10(4):221135",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "Gas-sensing measurements showed that nanostructures synthesized at 200°C (W3) showed higher sensor response of 17.89 towards 25 ppm NO2 at 185°C.",
+  "spans": [
+   {
+    "start": 67,
+    "end": 72,
+    "label": "TEMPERATURE",
+    "text": "200°C"
+   },
+   {
+    "start": 111,
+    "end": 116,
+    "label": "SENSOR_RESPONSE",
+    "text": "17.89"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "200°C is the synthesis temperature (was missed); 185°C is operating",
+  "evidence": ""
+ },
+ {
+  "id": "R20",
+  "n": 20,
+  "paper_id": "P05",
+  "source": "Dima et al., Processes 2022, 10(10):2027, doi:10.3390/pr10102027",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The calculated adsorption energy of the NH3 molecule on the ZnO (101) surface was −0.746 eV, which was negatively larger than the Eads (−0.279 eV) of the NO2 adsorption.",
+  "spans": [
+   {
+    "start": 60,
+    "end": 63,
+    "label": "MATERIAL",
+    "text": "ZnO"
+   },
+   {
+    "start": 82,
+    "end": 91,
+    "label": "ADSORPTION_ENERGY",
+    "text": "−0.746 eV"
+   },
+   {
+    "start": 136,
+    "end": 145,
+    "label": "ADSORPTION_ENERGY",
+    "text": "−0.279 eV"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "second adsorption energy (−0.279 eV) was unlabelled",
+  "evidence": ""
+ },
+ {
+  "id": "R21",
+  "n": 21,
+  "paper_id": "P05",
+  "source": "Dima et al., Processes 2022, 10(10):2027",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The chemisorption and physisorption energy values for the NO2 adsorption on the Sn-doped ZnO surface were −0.438 eV and −1.105 eV, respectively.",
+  "spans": [
+   {
+    "start": 80,
+    "end": 92,
+    "label": "MATERIAL",
+    "text": "Sn-doped ZnO"
+   },
+   {
+    "start": 106,
+    "end": 115,
+    "label": "ADSORPTION_ENERGY",
+    "text": "−0.438 eV"
+   },
+   {
+    "start": 120,
+    "end": 129,
+    "label": "ADSORPTION_ENERGY",
+    "text": "−1.105 eV"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "'and' span split into two values; material added",
+  "evidence": ""
+ },
+ {
+  "id": "R22",
+  "n": 22,
+  "paper_id": "P05",
+  "source": "Dima et al., Processes 2022, 10(10):2027",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "Furthermore, it was found that the Eads of the NH3 molecule was −0.187 eV on the Sn-doped ZnO (101) surface, which was less than the Eads value on the undoped surface.",
+  "spans": [
+   {
+    "start": 64,
+    "end": 73,
+    "label": "ADSORPTION_ENERGY",
+    "text": "−0.187 eV"
+   },
+   {
+    "start": 81,
+    "end": 93,
+    "label": "MATERIAL",
+    "text": "Sn-doped ZnO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "material added",
+  "evidence": ""
+ },
+ {
+  "id": "R23",
+  "n": 23,
+  "paper_id": "P05",
+  "source": "Dima et al., Processes 2022, 10(10):2027",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The adsorption stability of NH3 gas was reported to be the most stable, compared with other gases, with an adsorption energy value of −1.06 eV.",
+  "spans": [
+   {
+    "start": 134,
+    "end": 142,
+    "label": "ADSORPTION_ENERGY",
+    "text": "−1.06 eV"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R24",
+  "n": 24,
+  "paper_id": "P06",
+  "source": "Zhou, Chen, Xu, Peng, Sensors 2013, 13(5):6171, doi:10.3390/s130506171",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The detailed synthesis processes were as follows: in a typical synthesis of flower-like ZnO nanorods, Zn(NO3)2·6H2O (0.595 g, 2.0 mmol) and (NH4)2CO3 (0.384 g, 4.0 mmol) were dissolved completely in a mixture of absolute ethanol and distilled water (40.0 mL, 1/1, V/V) in a 100 mL capacity beaker.",
+  "spans": [
+   {
+    "start": 88,
+    "end": 91,
+    "label": "MATERIAL",
+    "text": "ZnO"
+   },
+   {
+    "start": 102,
+    "end": 115,
+    "label": "PRECURSOR",
+    "text": "Zn(NO3)2·6H2O"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R25",
+  "n": 25,
+  "paper_id": "P07",
+  "source": "Zhou et al., Nanomaterials 2025, 15(1):25, doi:10.3390/nano15010025",
+  "verification": "confirmed verbatim against source",
+  "text": "First, 12 g of Ti(SO4)2 was weighed and dissolved with 6 g of urea in 100 mL of deionized water. After stirring for 1.5 h and ultrasonic treatment for 0.5 h, a uniformly dispersed solution was obtained. After that, the solution was sealed in a reactor and kept at 180 °C for 3 h.",
+  "spans": [
+   {
+    "start": 15,
+    "end": 23,
+    "label": "PRECURSOR",
+    "text": "Ti(SO4)2"
+   },
+   {
+    "start": 264,
+    "end": 270,
+    "label": "TEMPERATURE",
+    "text": "180 °C"
+   },
+   {
+    "start": 275,
+    "end": 278,
+    "label": "REACTION_TIME",
+    "text": "3 h"
+   }
+  ],
+  "record_type": "passage of three consecutive sentences",
+  "change": "no change",
+  "evidence": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11721998/ (Section 2.2)"
+ },
+ {
+  "id": "R26",
+  "n": 26,
+  "paper_id": "P07",
+  "source": "Zhou et al., Nanomaterials 2025, 15(1):25",
+  "verification": "confirmed verbatim against source",
+  "text": "The TiO2/MoSe2 sensor exhibited high sensitivity to SO2; the response to 100 ppm of SO2 reached as high as 59.3, with a significantly shorter response and recovery time (15 s/13 s), as well as excellent repeatability, selectivity, and long-term stability.",
+  "spans": [
+   {
+    "start": 4,
+    "end": 14,
+    "label": "MATERIAL",
+    "text": "TiO2/MoSe2"
+   },
+   {
+    "start": 107,
+    "end": 111,
+    "label": "SENSOR_RESPONSE",
+    "text": "59.3"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "restored the full published sentence (record had been cut short); material is the TiO2/MoSe2 composite; response value 59.3",
+  "evidence": "https://www.mdpi.com/2079-4991/15/1/25 (abstract)"
+ },
+ {
+  "id": "R27",
+  "n": 27,
+  "paper_id": "P08",
+  "source": "Peng et al., Nanomaterials 2020, 10(4):774, doi:10.3390/nano10040774",
+  "verification": "confirmed verbatim against source",
+  "text": "Then, the solution was transferred to 100 mL Teflon-lined stainless autoclaves for hydrothermal reaction at 140 °C for 4 hours.",
+  "spans": [
+   {
+    "start": 108,
+    "end": 114,
+    "label": "TEMPERATURE",
+    "text": "140 °C"
+   },
+   {
+    "start": 119,
+    "end": 126,
+    "label": "REACTION_TIME",
+    "text": "4 hours"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7221834 (Section 2.1, PDF copy)"
+ },
+ {
+  "id": "R28",
+  "n": 28,
+  "paper_id": "P08",
+  "source": "Peng et al., Nanomaterials 2020, 10(4):774",
+  "verification": "confirmed verbatim against source",
+  "text": "The best working temperature is 150 °C at which the responses are 10.9 ± 0.53 and 4 ± 0.38 to 5 ppm and 0.2 ppm H2S gas, respectively.",
+  "spans": [
+   {
+    "start": 66,
+    "end": 70,
+    "label": "SENSOR_RESPONSE",
+    "text": "10.9"
+   },
+   {
+    "start": 82,
+    "end": 83,
+    "label": "SENSOR_RESPONSE",
+    "text": "4"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "150 °C is operating temperature; response values 10.9 and 4",
+  "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7221834 (Section 3.2, PDF copy)"
+ },
+ {
+  "id": "R29",
+  "n": 29,
+  "paper_id": "P09",
+  "source": "Kim et al., Sensors 2011, 11(11):10603, doi:10.3390/s111110603",
+  "verification": "confirmed verbatim against source",
+  "text": "These stock solutions were transferred into a Teflon-lined stainless steel autoclave, which was then sealed and heated at 180 °C for 24 h.",
+  "spans": [
+   {
+    "start": 122,
+    "end": 128,
+    "label": "TEMPERATURE",
+    "text": "180 °C"
+   },
+   {
+    "start": 133,
+    "end": 137,
+    "label": "REACTION_TIME",
+    "text": "24 h"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": "https://www2.mdpi.com/1424-8220/11/11/10603 (Section 2)"
+ },
+ {
+  "id": "R30",
+  "n": 30,
+  "paper_id": "P10",
+  "source": "Yang et al., Sensors 2024, 24(16):5311, doi:10.3390/s24165311",
+  "verification": "wording differs from source; replaced with abstract sentence",
+  "text": "The experimental tests showed that the Rb-loaded ZnO/In2O3 sensor achieved an excellent response value of 24.2 for 1 ppm NO2, with response and recovery times of 55 and 21 s, respectively.",
+  "spans": [
+   {
+    "start": 39,
+    "end": 58,
+    "label": "MATERIAL",
+    "text": "Rb-loaded ZnO/In2O3"
+   },
+   {
+    "start": 106,
+    "end": 110,
+    "label": "SENSOR_RESPONSE",
+    "text": "24.2"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "replaced with the matching abstract sentence; sentence wording did not match the source; replaced with the abstract sentence",
+  "evidence": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11359272/ (abstract)"
+ },
+ {
+  "id": "R31",
+  "n": 31,
+  "paper_id": "P11",
+  "source": "Zhou et al., Frontiers in Chemistry 2018, 6:194 (10.3389/fchem.2018.00194)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The mixture was stirred vigorously for 30 min and then transferred into a Teflon-lined stainless steel autoclave, sealed and heated to 180°C for 6 h.",
+  "spans": [
+   {
+    "start": 135,
+    "end": 140,
+    "label": "TEMPERATURE",
+    "text": "180°C"
+   },
+   {
+    "start": 145,
+    "end": 148,
+    "label": "REACTION_TIME",
+    "text": "6 h"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R32",
+  "n": 32,
+  "paper_id": "P12",
+  "source": "Hu et al., Frontiers in Chemistry 2018, 6:452 (10.3389/fchem.2018.00452)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "Secondly, the pH of the mixture was adjusted to 1.25 by HCl.",
+  "spans": [
+   {
+    "start": 48,
+    "end": 52,
+    "label": "PH",
+    "text": "1.25"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R33",
+  "n": 33,
+  "paper_id": "P13",
+  "source": "Hung et al., RSC Advances 2024, 14, 12438-12448 (10.1039/D4RA01265H)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The solution was then transferred into a 100 mL-volume Teflon autoclave and the hydrothermal process took place at 200 °C for 24 h.",
+  "spans": [
+   {
+    "start": 115,
+    "end": 121,
+    "label": "TEMPERATURE",
+    "text": "200 °C"
+   },
+   {
+    "start": 126,
+    "end": 130,
+    "label": "REACTION_TIME",
+    "text": "24 h"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R34",
+  "n": 34,
+  "paper_id": "P14",
+  "source": "Wei et al., Nanomaterials 2019, 9(7), 1015 (10.3390/nano9071015)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "Subsequently, 25% NH3·H2O was added dropwise, adjusting the pH to about 10.",
+  "spans": [
+   {
+    "start": 72,
+    "end": 74,
+    "label": "PH",
+    "text": "10"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "PH = numeric value only",
+  "evidence": ""
+ },
+ {
+  "id": "R35",
+  "n": 35,
+  "paper_id": "P15",
+  "source": "Zhao et al., Sensors 2020, 20(17), 4754 (10.3390/s20174754)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "3D hierarchical structures of n-ZnO/p-NiO heterojunctions were synthesized by one-pot hydrothermal method.",
+  "spans": [
+   {
+    "start": 30,
+    "end": 41,
+    "label": "MATERIAL",
+    "text": "n-ZnO/p-NiO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "MATERIAL without morphology word",
+  "evidence": ""
+ },
+ {
+  "id": "R36",
+  "n": 36,
+  "paper_id": "P16",
+  "source": "Chen et al., Sensors 2024, 24(1), 120 (10.3390/s24010120)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "First, a 1 mol/L NaOH solution was added dropwise to a H2PtCl6·6H2O solution until the pH of the solution reached 7.0.",
+  "spans": [
+   {
+    "start": 55,
+    "end": 67,
+    "label": "PRECURSOR",
+    "text": "H2PtCl6·6H2O"
+   },
+   {
+    "start": 114,
+    "end": 117,
+    "label": "PH",
+    "text": "7.0"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "NaOH and its 1 mol/L are not a metal precursor",
+  "evidence": ""
+ },
+ {
+  "id": "R37",
+  "n": 37,
+  "paper_id": "P17",
+  "source": "Nadargi et al., ACS Omega 2020, 5(15), 8587-8595 (10.1021/acsomega.9b04475)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The obtained sol was treated using the microwave hydrothermal process to yield the high-surface area (34.71 m2/g) CuO/ZnO nanocomposite.",
+  "spans": [
+   {
+    "start": 114,
+    "end": 121,
+    "label": "MATERIAL",
+    "text": "CuO/ZnO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "MATERIAL without morphology word",
+  "evidence": ""
+ },
+ {
+  "id": "R38",
+  "n": 38,
+  "paper_id": "P18",
+  "source": "Luan et al., Nanomaterials 2017, 7(10), 313 (10.3390/nano7100313)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "Herein, we present three-dimensional porous N-doped NiO nanosheets (NSs) for highly sensitive NO2 sensing applications.",
+  "spans": [
+   {
+    "start": 44,
+    "end": 55,
+    "label": "MATERIAL",
+    "text": "N-doped NiO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "MATERIAL without morphology word",
+  "evidence": ""
+ },
+ {
+  "id": "R39",
+  "n": 39,
+  "paper_id": "P19",
+  "source": "Jain et al., ACS Omega 2018, 3(2), 1977-1982 (10.1021/acsomega.7b01958)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The solution thus obtained was transferred into a 160 mL Teflon-lined autoclave and was heated at 120 °C for 16 h.",
+  "spans": [
+   {
+    "start": 98,
+    "end": 104,
+    "label": "TEMPERATURE",
+    "text": "120 °C"
+   },
+   {
+    "start": 109,
+    "end": 113,
+    "label": "REACTION_TIME",
+    "text": "16 h"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R40",
+  "n": 40,
+  "paper_id": "P20",
+  "source": "Abdulhamid et al., Scientific Reports 2023, 13, 19705 (10.1038/s41598-023-46960-w)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "ZnFe2O4 was synthesized using the hydrothermal method.",
+  "spans": [
+   {
+    "start": 0,
+    "end": 7,
+    "label": "MATERIAL",
+    "text": "ZnFe2O4"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R41",
+  "n": 41,
+  "paper_id": "P21",
+  "source": "Wu, Nanomaterials 2015, 5(3), 1250-1255 (10.3390/nano5031250)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The gas sensors were fabricated using the obtained WO3 powders.",
+  "spans": [
+   {
+    "start": 51,
+    "end": 54,
+    "label": "MATERIAL",
+    "text": "WO3"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R42",
+  "n": 42,
+  "paper_id": "P03",
+  "source": "Hjiri et al., Sensors 2019, 19(1), 167 (10.3390/s19010167)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "In the present work, hematite (α-Fe2O3) nanopowders were successfully prepared via a hydrothermal route.",
+  "spans": [
+   {
+    "start": 21,
+    "end": 29,
+    "label": "MATERIAL",
+    "text": "hematite"
+   },
+   {
+    "start": 31,
+    "end": 38,
+    "label": "MATERIAL",
+    "text": "α-Fe2O3"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "name and formula labelled as two mentions",
+  "evidence": ""
+ },
+ {
+  "id": "R43",
+  "n": 43,
+  "paper_id": "P02",
+  "source": "Ren et al., Nanomaterials 2022, 12(2), 228 (10.3390/nano12020228)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The reasonable design of SnO2-sensing materials with excellent structures is an ideal choice for gas sensors.",
+  "spans": [
+   {
+    "start": 25,
+    "end": 29,
+    "label": "MATERIAL",
+    "text": "SnO2"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R44",
+  "n": 44,
+  "paper_id": "P22",
+  "source": "Liu et al., Sensors 2019, 19(5), 1257 (10.3390/s19051257)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "S3 samples had the highest response value at 300 °C, at which point the response value reached 50.6.",
+  "spans": [
+   {
+    "start": 95,
+    "end": 99,
+    "label": "SENSOR_RESPONSE",
+    "text": "50.6"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "300 °C is operating temperature",
+  "evidence": ""
+ },
+ {
+  "id": "R45",
+  "n": 45,
+  "paper_id": "P23",
+  "source": "Sun et al., CrystEngComm 2012, 14, 8335-8337 (10.1039/C2CE26158H)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "Hollow α-Fe2O3 urchin-like spheres were prepared by annealing the FeOOH precursor, which was synthesized via a template-free hydrothermal method.",
+  "spans": [
+   {
+    "start": 7,
+    "end": 14,
+    "label": "MATERIAL",
+    "text": "α-Fe2O3"
+   },
+   {
+    "start": 66,
+    "end": 71,
+    "label": "PRECURSOR",
+    "text": "FeOOH"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R46",
+  "n": 46,
+  "paper_id": "P24",
+  "source": "Liu et al., RSC Advances 2016, 6, 14615-14619 (10.1039/C5RA24197A)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "Mesoporous single crystal indium oxide (In2O3) has been successfully prepared via a hydrothermal annealing route in the absence of templates and surfactants.",
+  "spans": [
+   {
+    "start": 26,
+    "end": 38,
+    "label": "MATERIAL",
+    "text": "indium oxide"
+   },
+   {
+    "start": 40,
+    "end": 45,
+    "label": "MATERIAL",
+    "text": "In2O3"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "name and formula labelled as two mentions",
+  "evidence": ""
+ },
+ {
+  "id": "R47",
+  "n": 47,
+  "paper_id": "P25",
+  "source": "Stanoiu et al., Chemosensors 2021, 9(6), 125 (10.3390/chemosensors9060125)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The autogenous pressure was ~25 atm.",
+  "spans": [
+   {
+    "start": 29,
+    "end": 35,
+    "label": "PRESSURE",
+    "text": "25 atm"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "'~' excluded from the span",
+  "evidence": ""
+ },
+ {
+  "id": "R48",
+  "n": 48,
+  "paper_id": "P26",
+  "source": "Li et al., Frontiers in Chemistry 2021, 9:786607 (10.3389/fchem.2021.786607) [review article]",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The adsorption energy decreases from 2.62 to 0.16 eV and the charge transfer decreases from 0.635e to 0.065e.",
+  "spans": [
+   {
+    "start": 37,
+    "end": 41,
+    "label": "ADSORPTION_ENERGY",
+    "text": "2.62"
+   },
+   {
+    "start": 45,
+    "end": 52,
+    "label": "ADSORPTION_ENERGY",
+    "text": "0.16 eV"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "'2.62 eV' does not occur; label '2.62' and '0.16 eV'",
+  "evidence": ""
+ },
+ {
+  "id": "R49",
+  "n": 49,
+  "paper_id": "P27",
+  "source": "Qin et al., Sensors 2020, 20(12), 3353 (10.3390/s20123353)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "In addition, the prepared In2O3 gas sensor had a wide detection range for ethanol concentration, and still had obvious response for 500 ppb ethanol.",
+  "spans": [
+   {
+    "start": 26,
+    "end": 31,
+    "label": "MATERIAL",
+    "text": "In2O3"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "'500 ppb ethanol' is a concentration, not a response value; removed",
+  "evidence": ""
+ },
+ {
+  "id": "R50",
+  "n": 50,
+  "paper_id": "P28",
+  "source": "Sensors 2025, 25, 1995 (10.3390/s25071995)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "ZnO-Pt/Ru achieved a response of 25-50 ppm H2S at the optimum operating temperature of 198 °C.",
+  "spans": [
+   {
+    "start": 0,
+    "end": 9,
+    "label": "MATERIAL",
+    "text": "ZnO-Pt/Ru"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "'25-50 ppm H2S' is a concentration, not a response value; 198 °C is operating",
+  "evidence": ""
+ },
+ {
+  "id": "R51",
+  "n": 51,
+  "paper_id": "P29",
+  "source": "Nanomaterials 2019, 9, 435 (10.3390/nano9030435)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The sensing response has reached 3.3 for 500 ppb H2S at 330 °C.",
+  "spans": [
+   {
+    "start": 33,
+    "end": 36,
+    "label": "SENSOR_RESPONSE",
+    "text": "3.3"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "ZnO does not occur in the sentence; 330 °C is operating",
+  "evidence": ""
+ },
+ {
+  "id": "R52",
+  "n": 52,
+  "paper_id": "P30",
+  "source": "Nanomaterials 2021, 11, 297 (10.3390/nano11020297)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "NiFe2O4 NSFs were synthesized by a facile one-step hydrothermal process and subsequent annealing treatment.",
+  "spans": [
+   {
+    "start": 0,
+    "end": 7,
+    "label": "MATERIAL",
+    "text": "NiFe2O4"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R53",
+  "n": 53,
+  "paper_id": "P31",
+  "source": "Li et al., Chemosensors 2024, 12, 43 (10.3390/chemosensors12030043)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "Specifically, it has a good linear response within 0.5-50 ppm NH3 at the optimal operating temperature of 230 °C.",
+  "spans": [],
+  "record_type": "single sentence",
+  "change": "Pd-ZnO does not occur; 230 °C is operating; no entities remain (negative example)",
+  "evidence": ""
+ },
+ {
+  "id": "R54",
+  "n": 54,
+  "paper_id": "P32",
+  "source": "Ao et al., Nanomaterials 2019, 9, 900 (10.3390/nano9060900)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "In this paper, a p-n heterojunction structure composed of NiO nanosheets (NSs) and ZnO NRs was prepared using a hydrothermal synthesis method.",
+  "spans": [
+   {
+    "start": 58,
+    "end": 61,
+    "label": "MATERIAL",
+    "text": "NiO"
+   },
+   {
+    "start": 83,
+    "end": 86,
+    "label": "MATERIAL",
+    "text": "ZnO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "'NiO/ZnO' does not occur; two separate materials",
+  "evidence": ""
+ },
+ {
+  "id": "R55",
+  "n": 55,
+  "paper_id": "P08",
+  "source": "Nanomaterials 2020, 10, 774 (10.3390/nano10040774)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "CuO nanoparticles were synthesized using a facile one-step hydrothermal method.",
+  "spans": [
+   {
+    "start": 0,
+    "end": 3,
+    "label": "MATERIAL",
+    "text": "CuO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "MATERIAL without morphology word",
+  "evidence": ""
+ },
+ {
+  "id": "R56",
+  "n": 56,
+  "paper_id": "P33",
+  "source": "Chemosensors 2023, 11, 264 (10.3390/chemosensors11050264)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "In this paper, NiTiO3 nanoparticles were synthesized by the hydrothermal method and used to modify NiO.",
+  "spans": [
+   {
+    "start": 15,
+    "end": 21,
+    "label": "MATERIAL",
+    "text": "NiTiO3"
+   },
+   {
+    "start": 99,
+    "end": 102,
+    "label": "MATERIAL",
+    "text": "NiO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R57",
+  "n": 57,
+  "paper_id": "P34",
+  "source": "Nanomaterials 2019, 9, 1599 (10.3390/nano9111599)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The Co3O4-ZnO nanoparticles composite was successfully synthesized by the one-step hydrothermal route and annealing process in this work.",
+  "spans": [
+   {
+    "start": 4,
+    "end": 13,
+    "label": "MATERIAL",
+    "text": "Co3O4-ZnO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R58",
+  "n": 58,
+  "paper_id": "P35",
+  "source": "Mineo et al., Chemosensors 2022, 10, 492 (10.3390/chemosensors10110492)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "Here, the hydrothermal synthesis of WO3 nanorods is reported, in addition to the realization of a chemo-resistive NO sensor.",
+  "spans": [
+   {
+    "start": 36,
+    "end": 39,
+    "label": "MATERIAL",
+    "text": "WO3"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "MATERIAL without morphology word",
+  "evidence": ""
+ },
+ {
+  "id": "R59",
+  "n": 59,
+  "paper_id": "P36",
+  "source": "Claros et al., Chemosensors 2022, 10, 353 (10.3390/chemosensors10090353)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "In this study, we report a straightforward and reproducible hydrothermal synthesis of copper oxide nanowires, their morphological and chemical characterization, and their application in gas sensing.",
+  "spans": [
+   {
+    "start": 86,
+    "end": 98,
+    "label": "MATERIAL",
+    "text": "copper oxide"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "MATERIAL without morphology word",
+  "evidence": ""
+ },
+ {
+  "id": "R60",
+  "n": 60,
+  "paper_id": "P37",
+  "source": "Carbon Nitride Decorated Ball-Flower like Co3O4 Hybrid Composite, 2018",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "In this paper, we report the synthesis of pCNH decorated Co3O4 composite (Co3O4/pCNH) via a simple hydrothermal method.",
+  "spans": [
+   {
+    "start": 42,
+    "end": 62,
+    "label": "MATERIAL",
+    "text": "pCNH decorated Co3O4"
+   },
+   {
+    "start": 74,
+    "end": 84,
+    "label": "MATERIAL",
+    "text": "Co3O4/pCNH"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "both mentions labelled; first keeps its modifier (pCNH decorated Co3O4)",
+  "evidence": ""
+ },
+ {
+  "id": "R61",
+  "n": 61,
+  "paper_id": "P38",
+  "source": "Glucose-Assisted Synthesis of Porous, Urchin-like Co3O4..., 2024",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "In this work, porous, urchin-like Co3O4 was synthesized using a hydrothermal method with the assistance of glucose and a subsequent calcination process.",
+  "spans": [
+   {
+    "start": 34,
+    "end": 39,
+    "label": "MATERIAL",
+    "text": "Co3O4"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "glucose is an additive, not a metal precursor",
+  "evidence": ""
+ },
+ {
+  "id": "R62",
+  "n": 62,
+  "paper_id": "P39",
+  "source": "Gas-Sensing Devices Based on Zn-Doped NiO Two-Dimensional Grainy Films..., 2015",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "Zn-doped NiO films on glass substrate were fabricated via the hydrothermal reaction combined with subsequent high-temperature oxidation method, as shown in Fig. 1.",
+  "spans": [
+   {
+    "start": 0,
+    "end": 12,
+    "label": "MATERIAL",
+    "text": "Zn-doped NiO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R63",
+  "n": 63,
+  "paper_id": "P40",
+  "source": "Engineering of Mesoporous Cube-like In2O3 Products..., 2024",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "Explicit contrast on the structural, microstructural, and textural properties of the synthesized In2O3 products was examined to determine their gas sensing performance.",
+  "spans": [
+   {
+    "start": 97,
+    "end": 102,
+    "label": "MATERIAL",
+    "text": "In2O3"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R64",
+  "n": 64,
+  "paper_id": "P41",
+  "source": "Facile Design and Hydrothermal Synthesis of In2O3 Nanocube Polycrystals..., ACS Omega 2020",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "In this paper, a novel In2O3 nanocube gas sensing material with high sensing performances was synthesized through a simple one-pot hydrothermal method.",
+  "spans": [
+   {
+    "start": 23,
+    "end": 28,
+    "label": "MATERIAL",
+    "text": "In2O3"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "MATERIAL without morphology word",
+  "evidence": ""
+ },
+ {
+  "id": "R65",
+  "n": 65,
+  "paper_id": "P42",
+  "source": "Hydrothermal Synthesis of Various Hierarchical ZnO Nanostructures..., 2013",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "Among these sensing materials, ZnO has attracted increasing attention and been proven to be a highly useful sensing material for detecting both oxidizing and reducing gases.",
+  "spans": [
+   {
+    "start": 31,
+    "end": 34,
+    "label": "MATERIAL",
+    "text": "ZnO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R66",
+  "n": 66,
+  "paper_id": "P43",
+  "source": "Sensitive and selective NiFe2O4-based gas sensor..., 2026",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "This work reports the successful hydrothermal synthesis of inverse spinel nickel ferrite NiFe2O4 nanomaterials for use as a chemiresistive gas sensor.",
+  "spans": [
+   {
+    "start": 74,
+    "end": 88,
+    "label": "MATERIAL",
+    "text": "nickel ferrite"
+   },
+   {
+    "start": 89,
+    "end": 96,
+    "label": "MATERIAL",
+    "text": "NiFe2O4"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "chemical name labelled as a second mention ('inverse spinel' is a structural descriptor and is left out)",
+  "evidence": ""
+ },
+ {
+  "id": "R67",
+  "n": 67,
+  "paper_id": "P44",
+  "source": "Zhang et al., Microsystems & Nanoengineering 2022, 8, 67 (10.1038/s41378-022-00398-8)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "After drying, they were calcined in a muffle furnace at 500 °C for 2 h to yield ZnO nanorods.",
+  "spans": [
+   {
+    "start": 80,
+    "end": 83,
+    "label": "MATERIAL",
+    "text": "ZnO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "500 °C / 2 h is calcination, not hydrothermal synthesis",
+  "evidence": ""
+ },
+ {
+  "id": "R68",
+  "n": 68,
+  "paper_id": "P45",
+  "source": "Hierarchical highly ordered SnO2 nanobowl branched ZnO nanowires..., Microsystems & Nanoengineering 2020 (10.1038/s41378-020-0142-6)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The hierarchical sensing materials were prepared in situ on microelectromechanical systems, which are expected to achieve high-performance gas sensors with superior sensitivity, long-term stability and repeatability.",
+  "spans": [],
+  "record_type": "single sentence",
+  "change": "SnO2/ZnO does not occur; no entities remain",
+  "evidence": ""
+ },
+ {
+  "id": "R69",
+  "n": 69,
+  "paper_id": "P46",
+  "source": "Hittini et al., Scientific Reports 2020, 10, 2940",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The Copper-Oxide (CuO) nanoparticles were prepared by a colloid microwave-assisted hydrothermal method that enables precise control of nanoparticle size.",
+  "spans": [
+   {
+    "start": 4,
+    "end": 16,
+    "label": "MATERIAL",
+    "text": "Copper-Oxide"
+   },
+   {
+    "start": 18,
+    "end": 21,
+    "label": "MATERIAL",
+    "text": "CuO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "name and formula labelled as two mentions",
+  "evidence": ""
+ },
+ {
+  "id": "R70",
+  "n": 70,
+  "paper_id": "P47",
+  "source": "Zhao et al., Scientific Reports 2015, 5, 7874 (10.1038/srep07874)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The morphology of SnO2 nanospheres was transformed into ultrathin nanosheets assembled architectures after Zn doping by one-step hydrothermal route.",
+  "spans": [
+   {
+    "start": 18,
+    "end": 22,
+    "label": "MATERIAL",
+    "text": "SnO2"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R71",
+  "n": 71,
+  "paper_id": "P48",
+  "source": "Sumayli et al., Scientific Reports 2025, 15, 16876",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "Porous ZnFe2O4 microspheres consisting of interwoven nanosheets doped with different concentrations of cobalt (ZC) with a diameter of approximately 1.5 μm were synthesized by a simple hydrothermal method.",
+  "spans": [
+   {
+    "start": 7,
+    "end": 14,
+    "label": "MATERIAL",
+    "text": "ZnFe2O4"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R72",
+  "n": 72,
+  "paper_id": "P49",
+  "source": "V2CTx MXene-based hybrid sensor..., Scientific Reports 2023",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "We used a hydrothermal method to synthesize multilayered V2CTx MXenes.",
+  "spans": [
+   {
+    "start": 57,
+    "end": 62,
+    "label": "MATERIAL",
+    "text": "V2CTx"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "V2CTx is the synthesised material, not a precursor",
+  "evidence": ""
+ },
+ {
+  "id": "R73",
+  "n": 73,
+  "paper_id": "P50",
+  "source": "NiO nanoparticle-decorated SnO2 nanosheets for ethanol sensing..., Microsystems & Nanoengineering 2019, 5, 21 (10.1038/s41378-019-0060-7)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "Herein, tetragonal rutile SnO2 nanosheets decorated with NiO nanoparticles were synthesized by a two-step hydrothermal process.",
+  "spans": [
+   {
+    "start": 26,
+    "end": 30,
+    "label": "MATERIAL",
+    "text": "SnO2"
+   },
+   {
+    "start": 57,
+    "end": 60,
+    "label": "MATERIAL",
+    "text": "NiO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "non-contiguous composite; two separate materials",
+  "evidence": ""
+ },
+ {
+  "id": "R74",
+  "n": 74,
+  "paper_id": "P51",
+  "source": "Qian et al., RSC Advances 2024, 14, 2214-2225 (10.1039/D3RA07264A)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "Fe2O3-loaded NiFe2O4 nanoblocks were successfully developed under a straightforward one-step hydrothermal synthesis method.",
+  "spans": [
+   {
+    "start": 0,
+    "end": 20,
+    "label": "MATERIAL",
+    "text": "Fe2O3-loaded NiFe2O4"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R75",
+  "n": 75,
+  "paper_id": "P52",
+  "source": "Highly Selective Gas Sensor Based on Litchi-like g-C3N4/In2O3..., Sensors 2023, 23, 148 (10.3390/s23010148)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "In this study, litchi-like g-C3N4/In2O3 composites were synthesized by a hydrothermal method and used to develop H2 sensors.",
+  "spans": [
+   {
+    "start": 27,
+    "end": 39,
+    "label": "MATERIAL",
+    "text": "g-C3N4/In2O3"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R76",
+  "n": 76,
+  "paper_id": "P53",
+  "source": "Negative Effects of Annealed Seed Layer..., Sensors 2022, 22, 390 (10.3390/s22010390)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The sensor exhibits ZnO nanorods grown by hydrothermal method and fabricated in a vertical device structure.",
+  "spans": [
+   {
+    "start": 20,
+    "end": 23,
+    "label": "MATERIAL",
+    "text": "ZnO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "MATERIAL without morphology word",
+  "evidence": ""
+ },
+ {
+  "id": "R77",
+  "n": 77,
+  "paper_id": "P54",
+  "source": "2D SnO2 Nanosheets: Synthesis, Characterization..., Nanomaterials 2018, 8, 112 (10.3390/nano8020112)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The 2D SnO2 nanosheets were synthesized via a facile hydrothermal process with neither substrates nor surfactants present.",
+  "spans": [
+   {
+    "start": 7,
+    "end": 11,
+    "label": "MATERIAL",
+    "text": "SnO2"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "MATERIAL without morphology word",
+  "evidence": ""
+ },
+ {
+  "id": "R78",
+  "n": 78,
+  "paper_id": "P55",
+  "source": "Ultrafast Response/Recovery..., ACS Applied Materials & Interfaces 2019, 11, 12761-12769 (10.1021/acsami.8b22517)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "In this work, α-Fe2O3 nano-ellipsoids were synthesized using a facile one-step hydrothermal method and investigated as highly sensitive H2S-sensing materials.",
+  "spans": [
+   {
+    "start": 14,
+    "end": 21,
+    "label": "MATERIAL",
+    "text": "α-Fe2O3"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "MATERIAL without morphology word",
+  "evidence": ""
+ },
+ {
+  "id": "R79",
+  "n": 79,
+  "paper_id": "P56",
+  "source": "Room-Temperature High-Performance H2S Sensor Based on Porous CuO Nanosheets..., ACS Applied Materials & Interfaces (10.1021/acsami.6b02893)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "Porous CuO nanosheets were prepared on alumina tubes using a facile hydrothermal method, and their morphology, microstructure, and gas-sensing properties were investigated.",
+  "spans": [
+   {
+    "start": 7,
+    "end": 10,
+    "label": "MATERIAL",
+    "text": "CuO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "MATERIAL without morphology word",
+  "evidence": ""
+ },
+ {
+  "id": "R80",
+  "n": 80,
+  "paper_id": "P57",
+  "source": "In Situ PL Tracking..., ACS Sensors 2025 (10.1021/acssensors.5c01682)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "Herein, we synthesized pristine In2O3 single-crystal porous nanosheets by the hydrothermal method and subsequently modulated the oxygen defects via Ho/Pr single and binary doping.",
+  "spans": [
+   {
+    "start": 32,
+    "end": 37,
+    "label": "MATERIAL",
+    "text": "In2O3"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "MATERIAL without morphology word",
+  "evidence": ""
+ },
+ {
+  "id": "R81",
+  "n": 81,
+  "paper_id": "P58",
+  "source": "Interfacial Engineering Facilitates Real-Time Detection..., ACS Sensors 2025, 10, 2019-2029 (10.1021/acssensors.4c03215)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "In this study, ternary metal sulfide (PbSnS)-incorporated metal oxide (SnO2) heterostructures were synthesized via a one-step hydrothermal method.",
+  "spans": [
+   {
+    "start": 38,
+    "end": 43,
+    "label": "MATERIAL",
+    "text": "PbSnS"
+   },
+   {
+    "start": 71,
+    "end": 75,
+    "label": "MATERIAL",
+    "text": "SnO2"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "'PbSnS/SnO2' does not occur; two separate materials",
+  "evidence": ""
+ },
+ {
+  "id": "R82",
+  "n": 82,
+  "paper_id": "P59",
+  "source": "Surface Modification of SnO2 Gas Sensors with WO3..., ACS Applied Electronic Materials 2025 (10.1021/acsaelm.5c01856)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The neat SnO2 nanoparticles (NPs) were synthesized using hydrothermal treatment and calcination.",
+  "spans": [
+   {
+    "start": 9,
+    "end": 13,
+    "label": "MATERIAL",
+    "text": "SnO2"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "MATERIAL without morphology word",
+  "evidence": ""
+ },
+ {
+  "id": "R83",
+  "n": 83,
+  "paper_id": "P44",
+  "source": "Zhang et al., Microsystems & Nanoengineering 2022, 8, 67 (10.1038/s41378-022-00398-8)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "The autoclave was placed in an oven at 120 °C for 3 h and subsequently cooled to room temperature naturally.",
+  "spans": [
+   {
+    "start": 39,
+    "end": 45,
+    "label": "TEMPERATURE",
+    "text": "120 °C"
+   },
+   {
+    "start": 50,
+    "end": 53,
+    "label": "REACTION_TIME",
+    "text": "3 h"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": ""
+ },
+ {
+  "id": "R84",
+  "n": 84,
+  "paper_id": "P44",
+  "source": "Zhang et al., Microsystems & Nanoengineering 2022, 8, 67 (10.1038/s41378-022-00398-8)",
+  "verification": "marked verified=True in the original batch; not re-checked in this audit",
+  "text": "After drying, they were placed in a muffle furnace for calcination at 500 °C for 2 h to finally obtain Pd-doped rGO/ZnO-SnO2 nanocomposites.",
+  "spans": [
+   {
+    "start": 103,
+    "end": 124,
+    "label": "MATERIAL",
+    "text": "Pd-doped rGO/ZnO-SnO2"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "500 °C / 2 h is calcination",
+  "evidence": ""
+ },
+ {
+  "id": "R85",
+  "n": 85,
+  "paper_id": "P60",
+  "source": "Xia et al., RSC Advances 2014 (10.1039/C4RA09083G)",
+  "verification": "confirmed verbatim against source",
+  "text": "In the present work, single-phase CuO particles were synthesized by a hydrothermal method and characterized by SEM, TEM and XRD.",
+  "spans": [
+   {
+    "start": 34,
+    "end": 37,
+    "label": "MATERIAL",
+    "text": "CuO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "MATERIAL without morphology word",
+  "evidence": "https://pubs.rsc.org/en/Content/ArticleLanding/2014/RA/C4RA09083G (abstract)"
+ },
+ {
+  "id": "R86",
+  "n": 86,
+  "paper_id": "P61",
+  "source": "Boosting Ethylene Glycol Sensing Performance..., ACS Applied Nano Materials 2023 (10.1021/acsanm.3c03690)",
+  "verification": "confirmed verbatim against source",
+  "text": "In this study, we developed a feasible hydrothermal technique for the synthesis of a hierarchical dendritic CuO/Co3O4 nanowire heterostructure, which exhibits a strong affinity for ethylene glycol (EG) adsorption.",
+  "spans": [
+   {
+    "start": 108,
+    "end": 117,
+    "label": "MATERIAL",
+    "text": "CuO/Co3O4"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "restored the full published sentence (record had been cut short); MATERIAL without morphology word",
+  "evidence": "https://pure.ecnu.edu.cn/en/publications/boosting-ethylene-glycol-sensing-performance-with-dendritic-hiera/ (abstract)"
+ },
+ {
+  "id": "R87",
+  "n": 87,
+  "paper_id": "P62",
+  "source": "Room-Temperature Ammonia Gas Sensor Based on Ti3C2Tx MXene/Graphene Oxide/CuO/ZnO..., ACS Applied Nano Materials 2023 (10.1021/acsanm.3c01637)",
+  "verification": "confirmed verbatim against source",
+  "text": "Various nanocomposites such as Mxene/GO, Mxene/ZnO, Mxene/CuO, Mxene/GO/ZnO, Mxene/GO/CuO, Mxene/ZnO/CuO, and Mxene/GO/ZnO/CuO were synthesized via the hydrothermal method and used as NH3 sensing materials in room-temperature gas sensors.",
+  "spans": [
+   {
+    "start": 31,
+    "end": 39,
+    "label": "MATERIAL",
+    "text": "Mxene/GO"
+   },
+   {
+    "start": 41,
+    "end": 50,
+    "label": "MATERIAL",
+    "text": "Mxene/ZnO"
+   },
+   {
+    "start": 52,
+    "end": 61,
+    "label": "MATERIAL",
+    "text": "Mxene/CuO"
+   },
+   {
+    "start": 63,
+    "end": 75,
+    "label": "MATERIAL",
+    "text": "Mxene/GO/ZnO"
+   },
+   {
+    "start": 77,
+    "end": 89,
+    "label": "MATERIAL",
+    "text": "Mxene/GO/CuO"
+   },
+   {
+    "start": 91,
+    "end": 104,
+    "label": "MATERIAL",
+    "text": "Mxene/ZnO/CuO"
+   },
+   {
+    "start": 110,
+    "end": 126,
+    "label": "MATERIAL",
+    "text": "Mxene/GO/ZnO/CuO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "restored the full published sentence (record had been cut short); Mxene/GO was unlabelled",
+  "evidence": "https://peeref.com/works/27895051 (abstract)"
+ },
+ {
+  "id": "R88",
+  "n": 88,
+  "paper_id": "P63",
+  "source": "Hao et al., RSC Advances 2017 (10.1039/C6RA28379A)",
+  "verification": "confirmed verbatim against source",
+  "text": "In this paper, we report on a facile hydrothermal approach combined with a subsequent annealing process for the controllable synthesis of a single-crystalline WO3–rGO porous nanocomposite.",
+  "spans": [
+   {
+    "start": 159,
+    "end": 166,
+    "label": "MATERIAL",
+    "text": "WO3–rGO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "restored the source's en dash in WO3–rGO; MATERIAL without morphology word",
+  "evidence": "https://pubs.rsc.org/is/content/articlehtml/2017/ra/c6ra28379a (abstract)"
+ },
+ {
+  "id": "R89",
+  "n": 89,
+  "paper_id": "P64",
+  "source": "Chen et al., RSC Advances 2016 (10.1039/C6RA09195D)",
+  "verification": "confirmed verbatim against source",
+  "text": "Here, pristine and WO3 decorated TiO2 nanoparticles were synthesized by a one-step hydrothermal method without the use of a surfactant or template and used to fabricate gas sensors.",
+  "spans": [
+   {
+    "start": 19,
+    "end": 37,
+    "label": "MATERIAL",
+    "text": "WO3 decorated TiO2"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "MATERIAL without morphology word",
+  "evidence": "https://pubs.rsc.org/en/content/articlehtml/2016/ra/c6ra09195d (abstract)"
+ },
+ {
+  "id": "R90",
+  "n": 90,
+  "paper_id": "P65",
+  "source": "Tian et al., RSC Advances 2016 (10.1039/C6RA19520B)",
+  "verification": "confirmed verbatim against source",
+  "text": "NiO/ZnO p–n heterostructures were successfully synthesized by using a hydrothermal method followed by calcination.",
+  "spans": [
+   {
+    "start": 0,
+    "end": 7,
+    "label": "MATERIAL",
+    "text": "NiO/ZnO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "restored the source's en dash in p–n; MATERIAL without morphology word",
+  "evidence": "https://pubs.rsc.org/en/content/articlehtml/2016/ra/c6ra19520b (abstract)"
+ },
+ {
+  "id": "R91",
+  "n": 91,
+  "paper_id": "P66",
+  "source": "Lv et al., RSC Advances 2014, 4, 22487 (10.1039/C4RA03121K)",
+  "verification": "confirmed verbatim against source",
+  "text": "SnO2 nanocrystals have been successfully synthesized by a hydrothermal method assisted by biuret.",
+  "spans": [
+   {
+    "start": 0,
+    "end": 4,
+    "label": "MATERIAL",
+    "text": "SnO2"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "biuret is an additive, not a metal precursor",
+  "evidence": "https://pubs.rsc.org/en/content/articlehtml/2014/ra/c4ra03121k (abstract)"
+ },
+ {
+  "id": "R92",
+  "n": 92,
+  "paper_id": "P67",
+  "source": "Catto et al., RSC Advances 2015 (10.1039/C5RA00581G)",
+  "verification": "confirmed verbatim against source",
+  "text": "One-dimensional (1D) ZnO nanorod-like structures were successfully grown via a hydrothermal method to be used as an ozone gas sensor.",
+  "spans": [
+   {
+    "start": 21,
+    "end": 24,
+    "label": "MATERIAL",
+    "text": "ZnO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "MATERIAL without morphology word",
+  "evidence": "https://pubs.rsc.org/en/content/articlehtml/2015/ra/c5ra00581g (abstract)"
+ },
+ {
+  "id": "R93",
+  "n": 93,
+  "paper_id": "P68",
+  "source": "Wang et al., RSC Advances 2015, 5, 41050-41058 (10.1039/C5RA00530B)",
+  "verification": "confirmed verbatim against source",
+  "text": "V2O5 nanowires decorated with SnO2 nanoparticles are prepared by two-step mild hydrothermal reaction, and the gas sensor device is fabricated by coating the nanowires as a thick film on the alumina tube.",
+  "spans": [
+   {
+    "start": 0,
+    "end": 4,
+    "label": "MATERIAL",
+    "text": "V2O5"
+   },
+   {
+    "start": 30,
+    "end": 34,
+    "label": "MATERIAL",
+    "text": "SnO2"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "restored the full published sentence (record had been cut short); MATERIAL without morphology word; two materials",
+  "evidence": "https://pubs.rsc.org/en/content/getauthorversionpdf/C5RA00530B (abstract)"
+ },
+ {
+  "id": "R94",
+  "n": 94,
+  "paper_id": "P69",
+  "source": "A fluorinated greenhouse gas sensor based on N-doped tin oxide materials, Environmental Science: Nano 2024 (10.1039/D3EN00679D)",
+  "verification": "confirmed verbatim against source",
+  "text": "Herein, we report a novel N-doped tin oxide semiconducting metal oxide prepared by using a facile hydrothermal method.",
+  "spans": [
+   {
+    "start": 26,
+    "end": 43,
+    "label": "MATERIAL",
+    "text": "N-doped tin oxide"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "no change",
+  "evidence": "https://pubs.rsc.org/en/content/articlehtml/2024/en/d3en00679d (abstract)"
+ },
+ {
+  "id": "R95",
+  "n": 95,
+  "paper_id": "P70",
+  "source": "Yu et al., RSC Advances 2015 (10.1039/C5RA22755K)",
+  "verification": "confirmed verbatim against source",
+  "text": "Ultrathin SnO2 nanosheets have been successfully synthesized through a simple low temperature hydrothermal strategy and developed for formaldehyde gas detection.",
+  "spans": [
+   {
+    "start": 10,
+    "end": 14,
+    "label": "MATERIAL",
+    "text": "SnO2"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "MATERIAL without morphology word",
+  "evidence": "https://pubs.rsc.org/en/content/articlehtml/2015/ra/c5ra22755k (abstract)"
+ },
+ {
+  "id": "R96",
+  "n": 96,
+  "paper_id": "P71",
+  "source": "Wang et al., RSC Advances 2015 (10.1039/C4RA14033H)",
+  "verification": "confirmed verbatim against source",
+  "text": "Spinel ZnFe2O4 nanoparticle-decorated rod-like ZnO nanoheterostructures have been successfully synthesized via a facile, one-pot and environmentally friendly low-temperature hydrothermal strategy.",
+  "spans": [
+   {
+    "start": 7,
+    "end": 14,
+    "label": "MATERIAL",
+    "text": "ZnFe2O4"
+   },
+   {
+    "start": 47,
+    "end": 50,
+    "label": "MATERIAL",
+    "text": "ZnO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "'ZnFe2O4/ZnO nanoheterostructures' does not occur; two separate materials",
+  "evidence": "https://pubs.rsc.org/en/content/articlehtml/2015/ra/c4ra14033h (abstract)"
+ },
+ {
+  "id": "R97",
+  "n": 97,
+  "paper_id": "P72",
+  "source": "Alenezi et al., Nanoscale 2014 (10.1039/C3NR04519F)",
+  "verification": "confirmed verbatim against source",
+  "text": "Facile and low cost hydrothermal routes are developed to fabricate three-dimensional (3D) hierarchical ZnO structures with high surface-to-volume ratios and an increased fraction of (0001) polar surfaces.",
+  "spans": [
+   {
+    "start": 103,
+    "end": 106,
+    "label": "MATERIAL",
+    "text": "ZnO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "MATERIAL without morphology word",
+  "evidence": "https://pubs.rsc.org/en/content/articlepdf/2014/nr/c3nr04519f (abstract)"
+ },
+ {
+  "id": "R98",
+  "n": 98,
+  "paper_id": "P73",
+  "source": "Humidity-tolerant and highly sensitive gas sensor for hydrogen sulfide..., RSC Advances 2024 (10.1039/D4RA01862A)",
+  "verification": "confirmed verbatim against source",
+  "text": "In this paper, the pure WO3 and CeO2-modified WO3 nanocubes were prepared by a simple hydrothermal method, and their gas-sensing characteristics in dry and humid atmospheres were investigated.",
+  "spans": [
+   {
+    "start": 24,
+    "end": 27,
+    "label": "MATERIAL",
+    "text": "WO3"
+   },
+   {
+    "start": 32,
+    "end": 49,
+    "label": "MATERIAL",
+    "text": "CeO2-modified WO3"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "restored the full published sentence (record had been cut short); pure WO3 and CeO2-modified WO3 kept as separate mentions",
+  "evidence": "https://pubs.rsc.org/en/content/articlepdf/2024/ra/d4ra01862a (abstract)"
+ },
+ {
+  "id": "R99",
+  "n": 99,
+  "paper_id": "P74",
+  "source": "Rawal, RSC Advances 2015, 5, 4135 (10.1039/C4RA12747A)",
+  "verification": "confirmed verbatim against source",
+  "text": "A surfactant assisted facial hydrothermal process has been employed for the synthesis of rutile and wurtzite phase SnO2 and ZnO nanoparticles, respectively, confirmed by X-ray diffraction studies.",
+  "spans": [
+   {
+    "start": 115,
+    "end": 119,
+    "label": "MATERIAL",
+    "text": "SnO2"
+   },
+   {
+    "start": 124,
+    "end": 127,
+    "label": "MATERIAL",
+    "text": "ZnO"
+   }
+  ],
+  "record_type": "single sentence",
+  "change": "'SnO2 nanoparticles' does not occur; two separate materials",
+  "evidence": "https://pubs.rsc.org/en/content/articlehtml/2015/ra/c4ra12747a (abstract)"
+ }
+]

@@ -1,0 +1,6 @@
+evaluation,data,SciBERT,MatSciBERT
+Templated held-out split,51 templated sentences,1.000,1.000
+Templated five-fold CV,498 templated sentences,1.000 ± 0.000,1.000 ± 0.000
+"Real literature, single pass",99 real sentences,0.253,0.268
+"Real literature, five-fold baseline",paper-grouped folds,0.270 ± 0.089,0.284 ± 0.100
+"Real literature, after mixing",paper-grouped folds,0.614 ± 0.067,0.686 ± 0.100
