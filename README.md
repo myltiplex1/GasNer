@@ -1,6 +1,6 @@
 # GasNER
 
-Named entity recognition for the hydrothermal synthesis parameters of metal oxide gas sensors. This repository holds the data, annotation guide, notebooks and saved outputs behind the paper *NER-Based Extraction of Metal Oxide Synthesis Parameters for Gas Sensitivity Using BERT Models*, which is currently under review.
+Named entity recognition for the hydrothermal synthesis parameters of metal oxide gas sensors. This repository holds the data, annotation guide, notebooks and saved outputs behind the paper *NER-Based Extraction of Metal Oxide Synthesis Parameters for Gas Sensitivity Using BERT Models*, which has been accepted at OAU TekConf.
 
 ## The study in brief
 
